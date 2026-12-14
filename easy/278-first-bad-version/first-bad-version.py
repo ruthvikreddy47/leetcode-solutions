@@ -11,7 +11,7 @@ class Solution:
 
             if isBadVersion(mid):
                 right = mid - 1
-                bad_version = min(bad_version, mid)
+                bad_version = mid
             else:
                 left = mid + 1
         
